@@ -29,7 +29,7 @@ figure{margin:0}
 .top nav a:hover,.top nav a[aria-current]{opacity:1;text-decoration:none;color:var(--accent)}
 
 /* Hero */
-.hero{padding:72px 0 0;text-align:center}
+.hero{padding-top:72px;text-align:center}
 .appicon{width:128px;height:128px;border-radius:29px;margin:0 auto 22px;box-shadow:0 8px 24px rgba(0,0,0,.15)}
 .hero h1{font-size:clamp(44px,7vw,80px);line-height:1.05;font-weight:700;letter-spacing:-.015em;margin:0}
 .hero .tag{font-size:clamp(24px,3.4vw,36px);line-height:1.15;font-weight:600;color:var(--sub);margin:10px 0 0}
@@ -118,3 +118,19 @@ footer nav a{color:var(--ink);opacity:.85}
   .glance{padding:24px}
 }
 @media (max-width:480px){.themes{grid-template-columns:repeat(2,1fr)}}
+
+/* Phone menu: one row with the app name, links in a drop-down */
+.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;color:var(--ink)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary svg{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.menu[open] summary{background:var(--alt)}
+.menu nav{gap:0;position:absolute;right:0;top:50px;min-width:200px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.15)}
+.menu nav a{padding:12px 14px;border-radius:10px;font-size:17px;color:var(--ink);opacity:1}
+.menu nav a[aria-current]{color:var(--accent)}
+@media (max-width:640px){
+  .top .wrap{flex-wrap:nowrap;min-height:56px}
+  .top nav.desk{display:none}
+  .menu{display:block}
+  .brand{font-size:20px}
+}
