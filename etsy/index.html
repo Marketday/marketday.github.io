@@ -3,49 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Market Day and Etsy</title>
-<style>
-  body{font-family:-apple-system,system-ui,sans-serif;background:#F6EAE7;color:#2A1A1E;margin:0;padding:32px 20px;line-height:1.55}
-  main{max-width:680px;margin:0 auto;background:#fff;border-radius:20px;padding:28px 24px;box-shadow:0 10px 30px rgba(176,42,87,.12)}
-  h1{margin-top:0;font-size:28px}
-  h2{font-size:19px;margin-top:28px}
-  a{color:#B02A57}
-  .muted{color:#6b5a5e;font-size:15px}
-  .notice{margin-top:28px;padding-top:16px;border-top:1px solid #eadad5;color:#6b5a5e;font-size:15px}
-  nav a{margin-right:14px}
-</style>
+<meta name="description" content="How Market Day uses the Etsy API: what it reads, why, how long it keeps it, and how sellers stay in control.">
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<main>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true"></span>Market Day</a>
+    <nav aria-label="Site">
+      <a href="../">Home</a>
+      <a href="../etsy/" aria-current="page">Etsy</a>
+      <a href="../support/">Help</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap narrow page">
   <h1>Market Day and Etsy</h1>
-  <p class="muted">Market Day by Capable Clover</p>
+  <p class="small">Market Day by Capable Clover · Updated December 2, 2026</p>
+  <div class="box notice">The term 'Etsy' is a trademark of Etsy, Inc. This Application uses Etsy's API, but is not endorsed or certified by Etsy.</div>
 
-  <p class="notice" style="margin-top:0;padding-top:0;border-top:0">The term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p>
+  <h2>What Market Day is</h2>
+  <p>Market Day is an iPhone and iPad app for small sellers at farmers markets, craft fairs and pop-ups. It shows each seller what their business really earns after booth fees, product costs, miles, card fees and sales tax. It's made and supported by Capable Clover, a small US company. It's our own app; we don't build apps for other companies.</p>
 
   <h2>Why sellers connect Etsy</h2>
-  <p>Many market sellers also sell on Etsy. Market Day puts a seller's Etsy orders next to their in-person market sales, so they can see their whole business in one place: total sales, which products sell best, what they kept after costs, and complete yearly numbers for their taxes.</p>
+  <p>Many market sellers also sell on Etsy. Market Day puts a seller's own Etsy orders next to their in-person sales, so they see their whole business in one place: total sales, which products sell best across markets and Etsy, what they kept after costs, and complete yearly numbers for their taxes. Market Day doesn't replace Etsy or any part of it: no listings, checkout, messages, shipping or buyer contact. Sellers keep running their shop on Etsy.</p>
 
-  <h2>How it works</h2>
-  <p>In the app, the seller goes to Money › Earnings › Online shops and taps Connect Etsy. They sign in on Etsy's own page (OAuth) and approve read-only access to their own shop. Market Day then brings in their paid orders. After that it checks for new orders when the app opens (at most once an hour), or when the seller taps Check for Orders.</p>
+  <h2>How a seller connects</h2>
+  <ol>
+    <li>In the app, the seller opens Money › Earnings › Online shops and taps <strong>Connect Etsy</strong>.</li>
+    <li>Market Day explains what it will read and asks the seller to agree to our <a href="../terms/">Terms of Use</a> and <a href="../privacy/">Privacy Policy</a> with <strong>Agree and Connect</strong>.</li>
+    <li>The seller signs in on Etsy's own page (OAuth 2.0 with PKCE) and approves read-only access to their own shop.</li>
+    <li>Market Day brings in the last year of paid orders. After that it checks for new ones when the app opens (at most once an hour), or when the seller taps <strong>Check for Orders</strong>.</li>
+  </ol>
+  <div class="shots" style="grid-template-columns:repeat(auto-fit,minmax(220px,300px));justify-content:center">
+    <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="../img/iphone-light-etsy-connect.png" alt="Market Day's Connect Etsy screen with what is read, links to the Terms of Use and Privacy Policy, Agree and Connect, and Etsy's notice" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Agree and Connect</strong>Shown before Etsy's sign-in.</figcaption></figure>
+  </div>
 
-  <h2>What Market Day reads</h2>
-  <p>Market Day asks Etsy only for read access (<code>transactions_r</code> and <code>shops_r</code>). It never creates, changes or deletes anything in an Etsy shop, and never contacts buyers.</p>
-  <p>For each paid order it keeps only:</p>
+  <h2>What Market Day reads, and nothing more</h2>
+  <p>Market Day asks Etsy for read access only: <code>transactions_r</code> (orders) and <code>shops_r</code> (the shop's id and name). It never creates, changes or deletes anything in an Etsy shop. For each paid order it keeps only:</p>
+  <table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr><td>Order number</td><td>So the same order is never counted twice</td></tr>
+    <tr><td>Order date</td><td>To put the sale in the right month and tax year</td></tr>
+    <tr><td>Order subtotal</td><td>Etsy sales totals</td></tr>
+    <tr><td>Each item's title, quantity and price</td><td>Best sellers across markets and Etsy</td></tr>
+    <tr><td>Shop id and name</td><td>To read the right shop and show which shop is connected</td></tr>
+  </table>
+  <p>It doesn't read or keep buyer names, addresses, emails, messages or reviews. It doesn't read listings, other shops or anything about Etsy itself. It doesn't send orders, shipping or tracking information to anyone. It doesn't use Etsy data for advertising, machine learning or AI, and never sells or shares it.</p>
+
+  <h2>Where the data is kept, and for how long</h2>
   <ul>
-    <li>the order number and date,</li>
-    <li>the order subtotal, and</li>
-    <li>each item's title, quantity and price.</li>
+    <li><strong>Only on the seller's devices.</strong> Orders go straight from Etsy to the seller's iPhone or iPad. Market Day has no servers, so nothing passes through us and we can't see it.</li>
+    <li><strong>Kept as the seller's own records, only as long as they want them.</strong> Orders are the seller's sales records for their bookkeeping and taxes, so they stay in the app until the seller removes them. Disconnecting Etsy offers to keep them or remove every Etsy order. Erase All My Data, or deleting the app, removes everything.</li>
+    <li><strong>Kept current.</strong> New and updated orders come in each time the app opens (at most hourly), well within a day of Etsy's own records.</li>
+    <li><strong>Sign-in.</strong> The Etsy sign-in is kept in the device's Keychain and deleted when the seller disconnects. Sellers can also remove access from their Etsy account settings.</li>
+    <li><strong>iCloud and partners, only if turned on.</strong> With iCloud Sync on, the seller's records (Etsy orders included) are copied to their own private iCloud. If they share with a business partner, an encrypted copy (AES-GCM) is shared with that partner only.</li>
   </ul>
-  <p>It doesn't keep buyer names, addresses, emails or messages.</p>
 
-  <h2>Where the data goes</h2>
-  <p>Orders go straight from Etsy to the seller's iPhone or iPad. Market Day has no servers, so nothing passes through us and we can't see it. The Etsy sign-in is kept in the device's Keychain. If the seller turns on iCloud sync, their records (Etsy orders included) are copied to their own private iCloud. If they share with a business partner, an encrypted copy is shared with that partner. Nothing is sold or given to anyone else.</p>
+  <h2>Security</h2>
+  <p>The data file is protected by iOS file encryption, the sign-in is stored in the Keychain, and an optional Face ID or passcode lock covers the app. If Etsy data were ever compromised, we would tell Etsy (dpo@etsy.com) and affected sellers within 24 hours of finding out.</p>
 
-  <h2>Disconnecting</h2>
-  <p>Disconnect Etsy in Money › Earnings › Online shops at any time. The seller chooses to keep their Etsy orders as their own records, or remove every Etsy order from the app. Access can also be removed from the Etsy account settings. Erase All My Data in Settings removes everything.</p>
+  <h2>Cost</h2>
+  <p>Connecting Etsy and bringing in Etsy orders is free for everyone. Market Day Pro covers the app's other features (such as Square, calendar and editing your own records) and is never needed for anything that uses Etsy.</p>
 
-  <h2>Contact</h2>
-  <p>Questions about Market Day and Etsy: <a href="https://capableclover.com">capableclover.com</a>. Read the <a href="../privacy/">privacy policy</a>.</p>
+  <h2>Support</h2>
+  <p>Sellers can email <a href="mailto:marketday@capableclover.com">marketday@capableclover.com</a> for help with Market Day and Etsy. The address is shown in the app under Connect Etsy and in Settings › Help. We answer every email, usually within two business days. If we ever stop offering the Etsy connection, we'll tell sellers and Etsy at least 30 days ahead and keep supporting them until then.</p>
+
+  <h2>Etsy's notice</h2>
+  <p class="notice">The term 'Etsy' is a trademark of Etsy, Inc. This Application uses Etsy's API, but is not endorsed or certified by Etsy.</p>
 </main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="../support/">Help</a>
+      <a href="../etsy/">Market Day and Etsy</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="mailto:marketday@capableclover.com">marketday@capableclover.com</a>
+    </nav>
+    <p>Market Day is made by Capable Clover in the United States. © 2026 Capable Clover.</p>
+    <p class="notice">The term 'Etsy' is a trademark of Etsy, Inc. This Application uses Etsy's API, but is not endorsed or certified by Etsy.</p>
+  </div>
+</footer>
 </body>
 </html>
