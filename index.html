@@ -7,11 +7,13 @@
 <title>Market Day: the business side of selling at markets</title>
 <meta name="description" content="Market Day is an iPhone and iPad app for farmers market, craft fair and pop-up sellers. See what each market really earns after fees, costs, miles and sales tax.">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Market Day</a>
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="28" height="28">Market Day</a>
     <nav aria-label="Site">
       <a href="./" aria-current="page">Home</a>
       <a href="etsy/">Etsy</a>
@@ -22,136 +24,138 @@
   </div>
 </header>
 <main>
-<div class="wrap">
-  <div class="hero">
-    <div>
-      <p class="eyebrow">For farmers market and craft fair sellers</p>
-      <h1>Know which markets are worth it.</h1>
-      <p class="lead">Market Day is an iPhone and iPad app that runs the business side of selling at markets: what each market really earned after booth fees, product costs, miles, card fees and sales tax, all in one place.</p>
-      <p><span class="badge">Coming to the App Store January 2027</span></p>
-      <p class="small">Opens with a sample business, so you can look around before connecting anything. US only.</p>
-    </div>
-    <div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-home.png" alt="Market Day's Home screen showing this month's sales, what was kept, and the next market day" width="1320" height="2868" loading="lazy"></div>
+<div class="hero wrap">
+  <img class="appicon" src="img/icon.png" alt="Market Day app icon" width="128" height="128">
+  <h1>Market Day</h1>
+  <p class="tag">Know which markets are worth it.</p>
+  <p class="lead">The business side of selling at farmers markets, craft fairs and pop-ups: what each market really earned after booth fees, product costs, miles, card fees and sales tax.</p>
+  <span class="cta">Coming to the App Store · January 2027</span>
+  <p class="small" style="margin-top:14px">For iPhone and iPad. Opens with a sample business, so you can look around first.</p>
+  <div class="hero-phones">
+    <div class="phone"><img src="img/iphone-light-markets.png" alt="Markets ranked by what each one earned" width="700" height="1521" loading="lazy"></div>
+    <div class="phone"><img src="img/iphone-light-home.png" alt="Home: last 30 days kept, sales and insights" width="700" height="1521" loading="lazy"></div>
+    <div class="phone"><img src="img/iphone-light-money-earnings.png" alt="Earnings: sales, costs and what was kept" width="700" height="1521" loading="lazy"></div>
   </div>
 </div>
 
-<section id="features">
+<section class="alt">
   <div class="wrap">
-    <p class="eyebrow">What it does</p>
-    <h2>Your whole market business, worked out for you</h2>
+    <div class="head">
+      <h2>Your whole market business,<br>worked out for you.</h2>
+      <p class="sub">Every number a market seller needs, without a spreadsheet.</p>
+    </div>
     <div class="grid">
-      <div class="card"><div class="dot c1"></div><h3>Every market's real numbers</h3><p>Sales minus booth fees, product costs, driving and card fees, so you see what you kept, not just what you took in.</p></div>
-      <div class="card"><div class="dot c2"></div><h3>Square, cash and calendar</h3><p>Card sales come in from Square, market days from your calendar, and cash, EBT and coupons take a tap after each market.</p></div>
-      <div class="card"><div class="dot c3"></div><h3>Sales tax and miles</h3><p>Sales tax for each market's rate, miles from your home to each market, and a yearly summary ready for tax time.</p></div>
-      <div class="card"><div class="dot c1"></div><h3>Online shops too</h3><p>Etsy and Shopify orders sit next to your market sales, so your yearly totals include everything you sell.</p></div>
-      <div class="card"><div class="dot c2"></div><h3>Insights and a 30-day plan</h3><p>What sells where, which markets to keep, and what to price or bundle, turned into a short plan you can check off.</p></div>
-      <div class="card"><div class="dot c3"></div><h3>Guides from official sources</h3><p>Permits, sales tax and first-market checklists, tailored to what you sell and your state, linking only to .gov and SCORE pages.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Every market's real numbers</h3><p>Sales minus booth fees, product costs, driving and card fees, so you see what you kept, not just what you took in.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Square, cash and coupons</h3><p>Card sales come in from Square. Cash, EBT and coupons take a tap after each market.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>Sales tax and miles</h3><p>Sales tax at each market's rate, miles from home to every market, and a yearly summary for tax time.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div><h3>Online shops too</h3><p>Etsy and Shopify orders sit next to your market sales, so your yearly totals include everything you sell.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 17l.7 1.8L21.5 19.5l-1.8.7L19 22l-.7-1.8-1.8-.7 1.8-.7L19 17z"/></svg></div><h3>Insights and a 30-day plan</h3><p>What sells where, which markets to keep, and what to price or bundle, turned into a plan you can check off.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></div><h3>Guides from official sources</h3><p>Permits, sales tax and first-market checklists for what you sell and your state, from .gov and SCORE.</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <p class="eyebrow">Real screens, sample business</p>
-    <h2>See it before you connect anything</h2>
-    <p class="small">These are real screenshots of the app with its built-in sample business.</p>
+    <div class="head">
+      <h2>See it before you connect anything.</h2>
+      <p class="sub">Real screens from the app, with its built-in sample business.</p>
+    </div>
     <div class="shots">
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-markets.png" alt="Markets tab listing each market with what it earned" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Markets</strong>Every market, ranked by what you kept.</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-money-earnings.png" alt="Money tab, Earnings section, with sales, costs and what was kept" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Earnings</strong>Sales, costs, tax and tips, added up.</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-money-insights.png" alt="Money tab, Insights section" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Insights</strong>What to keep doing, and what to change.</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-money-grow.png" alt="Money tab, Grow section with a monthly goal and 30-day plan" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Grow</strong>A monthly goal and a 30-day plan.</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/iphone-light-markets.png" alt="Markets tab" width="700" height="1521" loading="lazy"></div><figcaption><strong>Markets</strong>Ranked by what you kept.</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/iphone-light-money-earnings.png" alt="Earnings" width="700" height="1521" loading="lazy"></div><figcaption><strong>Earnings</strong>Sales, costs, tax and tips.</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/iphone-light-money-insights.png" alt="Insights" width="700" height="1521" loading="lazy"></div><figcaption><strong>Insights</strong>What to keep, what to change.</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/iphone-light-money-grow.png" alt="Grow" width="700" height="1521" loading="lazy"></div><figcaption><strong>Grow</strong>A goal and a 30-day plan.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="head">
+      <h2>Made for iPad, too.</h2>
+      <p class="sub">More room to see your whole business. Your iPhone and iPad stay in sync through your own iCloud, and you can share with a business partner.</p>
+    </div>
+    <div class="tablets">
+      <figure class="shot"><div class="tablet"><img src="img/ipad-light-money-earnings.png" alt="Earnings on iPad" width="900" height="1200" loading="lazy"></div><figcaption><strong>Earnings on iPad</strong></figcaption></figure>
+      <figure class="shot"><div class="tablet"><img src="img/ipad-dark-home-dusk.png" alt="Home on iPad in the Dusk theme, dark mode" width="900" height="1200" loading="lazy"></div><figcaption><strong>Home on iPad, Dusk in dark mode</strong></figcaption></figure>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <p class="eyebrow">Make it yours</p>
-    <h2>Five themes, light and dark</h2>
-    <div class="themes">
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-home.png" alt="Home in the Sunset theme, light" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Sunset</strong>Light</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-home-clover.png" alt="Home in the Clover theme, light" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Clover</strong>Light</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-home-canvas.png" alt="Home in the Canvas theme, light" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Canvas</strong>Light</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-home-dusk.png" alt="Home in the Dusk theme, light" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Dusk</strong>Light</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-light-home-graphite.png" alt="Home in the Graphite theme, light" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Graphite</strong>Light</figcaption></figure>
+    <div class="head">
+      <h2>Five themes. Light and dark.</h2>
+      <p class="sub">Sunset, Clover, Canvas, Dusk and Graphite, each made for both.</p>
     </div>
-    <div class="themes" style="margin-top:28px">
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-dark-home.png" alt="Home in the Sunset theme, dark" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Sunset</strong>Dark</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-dark-home-clover.png" alt="Home in the Clover theme, dark" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Clover</strong>Dark</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-dark-home-canvas.png" alt="Home in the Canvas theme, dark" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Canvas</strong>Dark</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-dark-home-dusk.png" alt="Home in the Dusk theme, dark" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Dusk</strong>Dark</figcaption></figure>
-      <figure class="shot"><div class="phone"><img onerror="this.parentNode.style.display='none'" src="img/iphone-dark-home-graphite.png" alt="Home in the Graphite theme, dark" width="1320" height="2868" loading="lazy"></div><figcaption><strong>Graphite</strong>Dark</figcaption></figure>
-    </div>
+    <div class="themes"><figure class="shot"><div class="phone"><img src="img/iphone-light-home.png" alt="Home in the Sunset theme, light" width="700" height="1521" loading="lazy"></div><figcaption><strong>Sunset</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-light-home-clover.png" alt="Home in the Clover theme, light" width="700" height="1521" loading="lazy"></div><figcaption><strong>Clover</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-light-home-canvas.png" alt="Home in the Canvas theme, light" width="700" height="1521" loading="lazy"></div><figcaption><strong>Canvas</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-light-home-dusk.png" alt="Home in the Dusk theme, light" width="700" height="1521" loading="lazy"></div><figcaption><strong>Dusk</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-light-home-graphite.png" alt="Home in the Graphite theme, light" width="700" height="1521" loading="lazy"></div><figcaption><strong>Graphite</strong></figcaption></figure></div>
+  </div>
+</section>
+<section class="dark" style="padding-top:80px">
+  <div class="wrap">
+    <div class="themes"><figure class="shot"><div class="phone"><img src="img/iphone-dark-home.png" alt="Home in the Sunset theme, dark" width="700" height="1521" loading="lazy"></div><figcaption><strong>Sunset</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-dark-home-clover.png" alt="Home in the Clover theme, dark" width="700" height="1521" loading="lazy"></div><figcaption><strong>Clover</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-dark-home-canvas.png" alt="Home in the Canvas theme, dark" width="700" height="1521" loading="lazy"></div><figcaption><strong>Canvas</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-dark-home-dusk.png" alt="Home in the Dusk theme, dark" width="700" height="1521" loading="lazy"></div><figcaption><strong>Dusk</strong></figcaption></figure><figure class="shot"><div class="phone"><img src="img/iphone-dark-home-graphite.png" alt="Home in the Graphite theme, dark" width="700" height="1521" loading="lazy"></div><figcaption><strong>Graphite</strong></figcaption></figure></div>
   </div>
 </section>
 
-<section id="connect">
+<section class="alt" id="connect">
   <div class="wrap">
-    <p class="eyebrow">Works with what you already use</p>
-    <h2>Square, Etsy, Shopify and your calendar</h2>
-    <div class="grid">
-      <div class="card"><h3>Square</h3><p>Card sales, items and tips come in on their own, with Square's real sales tax and card fees.</p></div>
-      <div class="card"><h3>Etsy</h3><p>Connect your shop to bring in paid orders, read-only. <a href="etsy/">How it works</a>.</p></div>
-      <div class="card"><h3>Shopify</h3><p>Bring in your Shopify order file to add online sales to your totals.</p></div>
-      <div class="card"><h3>Calendar</h3><p>Market days come from your calendar, with weather for each one.</p></div>
+    <div class="head">
+      <h2>Works with what you already use.</h2>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Square</h3><p>Card sales, items and tips come in on their own, with Square's real sales tax and card fees.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8"/></svg></div><h3>Etsy</h3><p>Connect your shop to bring in paid orders, read-only and free. <a href="etsy/">How it works</a></p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11.5l2-8H6"/></svg></div><h3>Shopify</h3><p>Bring in your Shopify order file to add online sales to your totals.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Calendar</h3><p>Market days come from your calendar, with the weather for each one.</p></div>
     </div>
   </div>
 </section>
 
 <section id="etsy">
   <div class="wrap">
-    <div class="box">
-      <p class="eyebrow">Market Day and Etsy, at a glance</p>
+    <div class="glance">
+      <p class="eyebrow">Market Day and Etsy</p>
+      <h2 style="font-size:32px">At a glance</h2>
       <ul>
-        <li><strong>Read-only, least data:</strong> <code>transactions_r</code> and <code>shops_r</code>. Order number, date, subtotal, and item title, quantity and price. No buyer names, addresses or emails.</li>
-        <li><strong>Seller's own shop only:</strong> the seller signs in on Etsy (OAuth) after tapping Agree and Connect to our <a href="terms/">Terms of Use</a> (with Etsy's disclaimer) and <a href="privacy/">Privacy Policy</a>.</li>
-        <li><strong>On the seller's device only:</strong> no servers. Updated each time the app opens. Kept only as the seller's own sales records; disconnect to keep or remove them.</li>
-        <li><strong>Free:</strong> connecting Etsy never needs a paid plan. Doesn't replace or copy Etsy, contact buyers, or use data for ads or AI.</li>
-        <li><strong>Support:</strong> <a href="mailto:marketday@capableclover.com">marketday@capableclover.com</a>, also shown in the app.</li>
+        <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div><strong>Read-only, least data.</strong> Scopes <code>transactions_r</code> and <code>shops_r</code>. Order number, date, subtotal, and each item's title, quantity and price. No buyer names, addresses or emails.</div></li>
+        <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></div><div><strong>The seller's own shop, with consent.</strong> The seller taps Agree and Connect to our <a href="terms/">Terms of Use</a> (with Etsy's disclaimer) and <a href="privacy/">Privacy Policy</a>, then signs in on Etsy (OAuth).</div></li>
+        <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><div><strong>Only on the seller's device.</strong> No servers. Updated each time the app opens. Kept only as the seller's own sales records; disconnect to keep or remove them.</div></li>
+        <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18"/><path d="M12 8c-2-3-6-3-6-.5S12 8 12 8zm0 0c2-3 6-3 6-.5S12 8 12 8z"/></svg></div><div><strong>Free.</strong> Connecting Etsy never needs a paid plan. Market Day doesn't replace or copy Etsy, contact buyers, or use Etsy data for ads or AI.</div></li>
+        <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></div><div><strong>Support.</strong> <a href="mailto:marketday@capableclover.com">marketday@capableclover.com</a>, also shown in the app.</div></li>
       </ul>
-      <p><a href="etsy/">Full details on how Market Day uses Etsy</a></p>
+      <p><a href="etsy/">Full details on how Market Day uses Etsy ›</a></p>
       <p class="notice">The term 'Etsy' is a trademark of Etsy, Inc. This Application uses Etsy's API, but is not endorsed or certified by Etsy.</p>
     </div>
   </div>
 </section>
 
-<section id="ipad">
+<section class="alt" id="pricing">
   <div class="wrap">
-    <p class="eyebrow">iPhone and iPad</p>
-    <h2>Room to see the whole business on iPad</h2>
-    <p class="small">Your iPhone and iPad stay in sync through your own iCloud, and you can share with a business partner.</p>
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
-      <figure class="shot"><div class="tablet"><img onerror="this.parentNode.style.display='none'" src="img/ipad-light-money-earnings.png" alt="Earnings on iPad" loading="lazy"></div><figcaption><strong>Earnings</strong></figcaption></figure>
-      <figure class="shot"><div class="tablet"><img onerror="this.parentNode.style.display='none'" src="img/ipad-dark-home-dusk.png" alt="Home on iPad in the Dusk theme, dark" loading="lazy"></div><figcaption><strong>Home, Dusk theme in dark mode</strong></figcaption></figure>
+    <div class="head">
+      <h2>Try everything free for a month.</h2>
+      <p class="sub">The sample business is always free to explore.</p>
     </div>
-  </div>
-</section>
-
-<section id="pricing">
-  <div class="wrap">
-    <p class="eyebrow">Pricing</p>
-    <h2>Try everything free for a month</h2>
     <div class="grid">
       <div class="card"><h3>Monthly</h3><p class="price">$5.99</p><p>per month after your free month</p></div>
       <div class="card"><h3>Yearly</h3><p class="price">$39.99</p><p>per year after your free month</p></div>
-      <div class="card"><h3>Lifetime</h3><p class="price">$79.99</p><p>once, yours for good</p></div>
+      <div class="card"><h3>Lifetime</h3><p class="price">$79.99</p><p>one time, yours for good</p></div>
     </div>
-    <p class="small" style="margin-top:16px">The sample business is always free to explore. Market Day Pro is needed to bring in and change your own records. Bringing in Etsy orders is free. Subscriptions renew until you cancel in your Apple ID settings.</p>
+    <p class="small" style="text-align:center;margin-top:22px">Market Day Pro is needed to bring in and change your own records. Bringing in Etsy orders is free. Subscriptions renew until cancelled in your Apple ID settings.</p>
   </div>
 </section>
 
 <section id="privacy">
-  <div class="wrap narrow">
-    <p class="eyebrow">Privacy</p>
-    <h2>Your numbers stay yours</h2>
-    <p>Market Day has no servers, no accounts, no ads and no tracking. Your data stays on your iPhone and iPad and, if you turn it on, in your own iCloud. We can't see it. <a href="privacy/">Read the privacy policy</a>.</p>
+  <div class="wrap" style="text-align:center">
+    <div class="big-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+    <h2>Your numbers stay yours.</h2>
+    <p class="sub">No servers, no accounts, no ads, no tracking. Your data stays on your iPhone and iPad and, if you turn it on, in your own iCloud. <a href="privacy/">Privacy Policy ›</a></p>
   </div>
 </section>
 
-<section id="faq">
-  <div class="wrap narrow">
-    <p class="eyebrow">Questions</p>
-    <h2>Common questions</h2>
+<section class="alt" id="faq">
+  <div class="wrap faq">
+    <h2 style="text-align:center">Questions</h2>
     <h3>Do I need Square?</h3>
     <p>No. Square brings in card sales on its own, but you can add cash and other sales yourself, and bring in Etsy or Shopify orders.</p>
     <h3>Does it work on iPad?</h3>
